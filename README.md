@@ -16,7 +16,7 @@ Ce dépôt centralise les travaux d'ingénierie, architectures, codes sources et
 | **Bloc 1** | Concevoir et piloter la gouvernance des données et des systèmes d'IA | **Spotify** (Framework Gouvernance Data & IA, DMBOK · Gartner EIM · RGPD · EU AI Act) | 15 min + 15 min Q&A | [`Certification/01_BLOC_1_GOUVERNANCE_SPOTIFY/`](./Certification/01_BLOC_1_GOUVERNANCE_SPOTIFY/) |
 | **Bloc 2** | Concevoir et déployer l'infrastructure de données et de calcul pour l'IA | **Stripe** (Architecture AWS Souveraine `eu-west-3` · inférence `p99 < 100 ms`) | 5 min + 15 min Q&A | [`Certification/02_BLOC_2_ARCHITECTURE_STRIPE/`](./Certification/02_BLOC_2_ARCHITECTURE_STRIPE/) & [Dépôt `stripe-architecture-terraform`](https://github.com/Whiitewizzard/stripe-architecture-terraform) |
 | **Bloc 3** | Concevoir et mettre en œuvre des pipelines de données pour l'IA | **Fraud Detection** (Streaming Kafka · Batch Airflow · MLflow Registry · Pandera) | 5 min + 15 min Q&A | [`Certification/03_BLOC_3_PIPELINE_FRAUD_DETECTION/`](./Certification/03_BLOC_3_PIPELINE_FRAUD_DETECTION/) & [Dépôt `fraud-detection-pipeline`](https://github.com/Whiitewizzard/fraud-detection-pipeline) |
-| **Bloc 4** | Concevoir et piloter l'industrialisation et le déploiement de solutions d'IA | **CliNER-MLOps** (Qwen 2.5 7B QLoRA · RAG BioBERT · Drift Wasserstein · FinOps Auto-Kill) | 5 min + 15 min Q&A | [`Certification/04_BLOC_4_MLOPS_CLINER/`](./Certification/04_BLOC_4_MLOPS_CLINER/) & [Dépôt `cliner-mlops`](https://github.com/Whiitewizzard/cliner-mlops) |
+| **Bloc 4** | Concevoir et piloter l'industrialisation et le déploiement de solutions d'IA | **CliNER-MLOps** (Qwen 2.5 7B QLoRA · RAG BioBERT · Drift Wasserstein · FinOps Auto-Kill) | 5 min + 10 min Q&A | [`Certification/04_BLOC_4_MLOPS_CLINER/`](./Certification/04_BLOC_4_MLOPS_CLINER/) & [Dépôt `cliner-mlops`](https://github.com/Whiitewizzard/cliner-mlops) |
 
 ---
 
@@ -121,9 +121,9 @@ L'examen final se déroule sous la forme d'une soutenance orale séquentielle co
 * **Bloc 1 (Gouvernance — Spotify) :** 15 min de présentation + 15 min de questions / réponses *(30 min)*
 * **Bloc 2 (Architecture — Stripe) :** 5 min de présentation + 15 min de questions / réponses *(20 min — conception)*
 * **Bloc 3 (Pipelines — Fraud Detection) :** 5 min de présentation + 15 min de questions / réponses *(20 min — pipeline déployé)*
-* **Bloc 4 (MLOps — CliNER-MLOps) :** 5 min de présentation + 15 min de questions / réponses *(20 min — application & MLOps en production)*
+* **Bloc 4 (MLOps — CliNER-MLOps) :** 5 min de présentation + 10 min de questions / réponses *(15 min — application & MLOps en production)*
 
-Session totale : **90 minutes** (1 h 30), 10 décembre 2026.
+Session évaluée : **85 minutes** de contenu (créneau Discord Jedha : 90 minutes), 10 décembre 2026 à 17:00.
 
 ---
 
