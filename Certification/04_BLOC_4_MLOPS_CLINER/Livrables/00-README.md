@@ -66,9 +66,10 @@ Les fichiers sont numérotés dans l'ordre de lecture recommandé :
 
 ## 🎓 Contexte certification & équipe
 
-Le projet **CliNER-MLOps** a été développé en équipe de 4 ingénieurs durant le cursus "Architecte en IA" du Jedha Bootcamp, sous la supervision technique de **Christopher Gilleron** pour la phase de fine-tuning :
+Le projet **CliNER-MLOps** a été développé initialement en équipe de 5 ingénieurs durant le cursus "Architecte en IA" du Jedha Bootcamp :
 
 - **Arnaud Hoarau**
+- **Christopher Gilleron**
 - **Patrick Mouliom**
 - **Karim Atebata**
 - **Jérémie Becker**
