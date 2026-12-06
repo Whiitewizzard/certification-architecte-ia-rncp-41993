@@ -1,0 +1,49 @@
+CERTIFICATION ARCHITECTE EN INTELLIGENCE ARTIFICIELLE (RNCP 41993 — NIVEAU 7)
+Candidat : Arnaud HOARAU
+Organisme certificateur : Jedha Bootcamp (France Compétences)
+Soutenance : 10 décembre 2026
+
+======================================================================
+LIENS OFFICIELS GITHUB & DÉMONSTRATIONS (TOUS LES BLOCS)
+======================================================================
+
+- Dépôt GitHub principal (4 Blocs RNCP 41993) :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993
+
+- BLOC 1 (Gouvernance Data & IA — Spotify) :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/Certification/01_BLOC_1_GOUVERNANCE_SPOTIFY
+
+  Note : Ce bloc porte sur la gouvernance stratégique (DMBOK, Gartner, RACI, RGPD/AI Act)
+         et ne comporte pas de déploiement applicatif ni de démonstration vidéo.
+
+- BLOC 2 (Architecture Data & Cloud Souveraine AWS — Stripe) :
+  * Livrables & synthèse : https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/Certification/02_BLOC_2_ARCHITECTURE_STRIPE
+  * Dépôt Terraform IaC (6 modules production-grade) : https://github.com/Whiitewizzard/stripe-architecture-terraform
+
+  Note : Ce bloc porte sur la conception d'architecture data et cloud souveraine
+         (modélisation OLTP/OLAP/NoSQL, pipelines streaming, conformité PCI-DSS v4.0 / RGPD / CCPA,
+         SLA d'inférence < 100 ms). Il ne comporte pas de déploiement applicatif en production
+         ni de démonstration vidéo — les livrables sont des documents d'architecture et du code IaC.
+
+- BLOC 3 (Pipelines Streaming Kafka & Batch Airflow — Fraud Detection) :
+  * Dépôt applicatif complet (code pipeline) : https://github.com/Whiitewizzard/fraud-detection-pipeline
+  * Livrables & synthèse : https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/Certification/03_BLOC_3_PIPELINE_FRAUD_DETECTION
+  * Démonstration vidéo complète (~8 min — Google Drive) :
+    https://drive.google.com/file/d/1qfeTTp7G0lMidoYo4CDOKgdufFSIR7rL/view?usp=drive_link
+
+- BLOC 4 (Industrialisation & MLOps — CliNER-MLOps) :
+  * Dépôt applicatif complet (API, Streamlit, MLOps, Terraform IaC, CI/CD) : https://github.com/Whiitewizzard/cliner-mlops
+  * Workflows CI/CD GitHub Actions : https://github.com/Whiitewizzard/cliner-mlops/actions
+  * Livrables & synthèse : https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/Certification/04_BLOC_4_MLOPS_CLINER
+  * Application Streamlit en production (Render) : https://cliner-mlops.onrender.com/
+  * Serveur MLflow Registry (Google Cloud Run) : https://mlflow-cliner-mlops-1054740171053.europe-west9.run.app
+  * Model Card HuggingFace : https://huggingface.co/Elicopter6/qwen-7b-chia-ner
+  * Démo vidéo courte (3 min 52 s — Google Drive) : voir Certification/04_BLOC_4_MLOPS_CLINER/Livrables/06-LIEN_VIDEO_DEMO.md
+  * Démo vidéo longue (11 min 16 s — Google Drive) : voir Certification/04_BLOC_4_MLOPS_CLINER/Livrables/06-LIEN_VIDEO_DEMO.md
+
+======================================================================
+CONTACT
+======================================================================
+Email : arnaudhoarau0@gmail.com
+GitHub : https://github.com/Whiitewizzard
+HuggingFace : https://huggingface.co/Elicopter6

@@ -1,0 +1,17 @@
+CERTIFICATION ARCHITECTE IA (RNCP 41993 — BLOC 3 : DÉTECTION DE FRAUDE TEMPS RÉEL & BATCH)
+Candidat : Arnaud HOARAU
+Cas d'étude : Pipeline Fraud Detection (streaming Kafka + batch Airflow + MLflow)
+
+- Lien GitHub du dépôt principal (code pipeline complet) :
+  https://github.com/Whiitewizzard/fraud-detection-pipeline
+
+- Lien GitHub du dossier Bloc 3 (livrables & synthèse) :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/03_BLOC_3_PIPELINE_FRAUD_DETECTION
+
+- Lien GitHub du dépôt global RNCP 41993 :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993
+
+- Démonstration vidéo complète (~8 min · hébergée Google Drive) :
+  https://drive.google.com/file/d/1qfeTTp7G0lMidoYo4CDOKgdufFSIR7rL/view?usp=drive_link
+
+Note : Cette vidéo illustre le pipeline complet en fonctionnement — ingestion Kafka, quality gate Pandera, scoring in-process, alerting SMTP, persistance Neon PostgreSQL + S3, et audit matinal via DAG Airflow. Hébergement externe car la vidéo pèse ~644 Mo (format .mov Retina), au-delà de la limite GitHub de 100 Mo par fichier.

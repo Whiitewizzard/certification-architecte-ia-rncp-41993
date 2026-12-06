@@ -1,0 +1,163 @@
+{
+	"Nom": "My Estimate",
+	"Coût total": {
+		"mensuellement": "14423.33",
+		"initiaux": "0.00",
+		"12 mois": "173079.96"
+	},
+	"Métadonnées": {
+		"Devise": "USD",
+		"Local": "fr_FR",
+		"Créé le": "10/10/2026 17:46:59",
+		"Mentions légales": "AWS Pricing Calculator fournit seulement une estimation de vos frais AWS et n'inclut pas toutes les taxes qui peuvent s'appliquer. Les frais réels dépendent de divers facteurs, et notamment de votre utilisation réelle des services AWS.",
+		"URL de partage": "https://calculator.aws/#/estimate?id=cdd573b807b67c5c490bad5996d3f6da6d84f8b2"
+	},
+	"Groupes": {
+		"Services": [
+			{
+				"Nom du service": "Amazon Aurora PostgreSQL-Compatible DB",
+				"Description": "Stripe fraud scoring - Primary DB",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "3353.46",
+					"initiaux": "0.00",
+					"12 mois": "40241.52"
+				},
+				"Propriétés": {
+					"Option de configuration de cluster Aurora PostgreSQL": "Aurora Standard",
+					"Quantité": "3",
+					"Type dinstance": "db.r6g.2xlarge",
+					"Utilisation": "100 %Utilized/Month",
+					"Modèle de tarification": "OnDemand",
+					"Quantité de stockage": "400 Go",
+					"Stockage de sauvegarde supplémentaire": "400 Go"
+				}
+			},
+			{
+				"Nom du service": "AWS Lambda",
+				"Description": "Stripe fraud scoring - Inference layer",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "8329.59",
+					"initiaux": "0.00",
+					"12 mois": "99955.08"
+				},
+				"Propriétés": {
+					"Architecture": "x86",
+					"Mode dappel": "Mise en tampon",
+					"Volume de magasin éphémère alloué": "512 Mo",
+					"Nombre de requêtes": "13000000000 par mois",
+					"Nombre de demandes de simultanéité provisionnée": "1 par mois",
+					"Simultanéité": "50",
+					"Heure à laquelle la simultanéité provisionnée est activée": "730 heures"
+				}
+			},
+			{
+				"Nom du service": "DynamoDB on-demand capacity",
+				"Description": "Stripe fraud scoring - Feature store online",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "1129.51",
+					"initiaux": "0.00",
+					"12 mois": "13554.12"
+				},
+				"Propriétés": {
+					"Classe de table": "Standard",
+					"Taille moyenne d'élément (tous les attributs)": "1 Ko",
+					"Taille du stockage des données": "50 Go"
+				}
+			},
+			{
+				"Nom du service": "DynamoDB Streams",
+				"Description": "Stripe fraud scoring - Feature store online",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "118.50",
+					"initiaux": "0.00",
+					"12 mois": "1422.00"
+				},
+				"Propriétés": {
+					"Nombre de demandes d'API GetRecord de flux DynamoDB": "500 million par mois"
+				}
+			},
+			{
+				"Nom du service": "DynamoDB Backup and restore",
+				"Description": "Stripe fraud scoring - Feature store online",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "11.89",
+					"initiaux": "0.00",
+					"12 mois": "142.68"
+				},
+				"Propriétés": {
+					"Stockage de données de restauration à un instant dans le passé (PITR, Point-In-Time Recovery)": "50 Go"
+				}
+			},
+			{
+				"Nom du service": "Amazon Redshift",
+				"Description": "Stripe - Compliance datamart + reporting CFO",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "1193.67",
+					"initiaux": "0.00",
+					"12 mois": "14324.04"
+				},
+				"Propriétés": {
+					"RPU de base": "32",
+					"Durée d'exécution quotidienne attendue (en heures)": "3",
+					"Stockage de sauvegarde supplémentaire": "100 Go",
+					"Taille de stockage gérée": "100 Go"
+				}
+			},
+			{
+				"Nom du service": "SageMaker Training",
+				"Description": "Stripe - Fraud ML training + inference fallback",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "71.30",
+					"initiaux": "0.00",
+					"12 mois": "855.60"
+				},
+				"Propriétés": {
+					"Stockage": "SSD à usage général (gp2)",
+					"Nom de l'instance": "ml.g4dn.xlarge",
+					"Heure(s) par instance et par tâche": "16",
+					"Nombre d'instances par tâche": "1",
+					"Nombre de tâches d'entraînement par mois": "4"
+				}
+			},
+			{
+				"Nom du service": "SageMaker Real-Time Inference",
+				"Description": "Stripe - Fraud ML training + inference fallback",
+				"Région": "Europe (Paris)",
+				"Statut": "",
+				"Coût du service": {
+					"mensuellement": "215.41",
+					"initiaux": "0.00",
+					"12 mois": "2584.92"
+				},
+				"Propriétés": {
+					"Stockage": "SSD à usage général (gp2)",
+					"Nom de l'instance": "ml.m5.xlarge",
+					"Nombre de modèles déployés": "1",
+					"Nombre de modèles par point de terminaison": "1",
+					"Nombre d'instances par point de terminaison": "1",
+					"Nombre d'heures d'utilisation par jour du point de terminaison": "24",
+					"Nombre de jours d'utilisation par mois du point de terminaison": "30",
+					"Nombre de tâches Model Monitor par mois": "30",
+					"Nombre d'instances Model Monitor par tâche": "1",
+					"Heure(s) par instance Model Monitor par tâche": "1",
+					"Données traitées ENTRANTES": "500 Go",
+					"Données traitées SORTANTES": "50 Go"
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,53 @@
+# ============================================================
+# Terraform
+# ============================================================
+# Local state files (NEVER commit — contains secrets)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform workspace
+.terraform/
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
+
+# tfvars with secrets (keep .example files committed)
+terraform.tfvars
+*.auto.tfvars
+*.auto.tfvars.json
+!terraform.tfvars.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Plan output files
+*.tfplan
+*.tfplan.json
+plan.out
+
+# ============================================================
+# Lambda packaging artifacts
+# ============================================================
+modules/lambda/dist/
+modules/lambda/lambda.zip
+modules/*/dist/
+
+# ============================================================
+# Editor / OS
+# ============================================================
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python (if Lambda source gets expanded)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+venv/
+.venv/

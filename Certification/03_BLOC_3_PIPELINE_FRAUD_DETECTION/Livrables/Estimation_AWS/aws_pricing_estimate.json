@@ -1,0 +1,145 @@
+{
+	"Name": "Bloc3 Fraud Pipeline - Prod 1M tx/jour",
+	"Total Cost": {
+		"monthly": "323.82",
+		"upfront": "0.00",
+		"12 months": "3885.84"
+	},
+	"Metadata": {
+		"Currency": "USD",
+		"Locale": "en_US",
+		"Created On": "27/11/2026 23:16:15",
+		"Legal Disclaimer": "AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.",
+		"Share Url": "https://calculator.aws/#/estimate?id=905e43e93339d9610390e55eb5b8f54b79e78cd4"
+	},
+	"Groups": {
+		"Services": [
+			{
+				"Service Name": "Amazon EC2 ",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "55.92",
+					"upfront": "0.00",
+					"12 months": "671.02"
+				},
+				"Properties": {
+					"Tenancy": "Shared Instances",
+					"Operating system": "Linux",
+					"Workload": "Consistent, Number of instances: 2",
+					"Advance EC2 instance": "t3.medium",
+					"Pricing strategy": "1yr  No Upfront",
+					"Enable monitoring": "disabled",
+					"DT Inbound: Not selected": "0 TB per month",
+					"DT Outbound: Not selected": "0 TB per month",
+					"DT Intra-Region:": "0 TB per month"
+				}
+			},
+			{
+				"Service Name": "Amazon RDS for PostgreSQL",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "120.84",
+					"upfront": "0.00",
+					"12 months": "1450.10"
+				},
+				"Properties": {
+					"Storage amount": "100 GB",
+					"Storage volume": "General Purpose SSD (gp3)",
+					"Nodes": "1",
+					"Instance Type": "db.t3.medium",
+					"Utilization (On-Demand only)": "100 %Utilized/Month",
+					"Deployment Option": "Multi-AZ",
+					"Pricing Model": "Reserved",
+					"Lease Offering Term": "1yr",
+					"Purchase Option": "No Upfront",
+					"Additional backup storage": "100 GB"
+				}
+			},
+			{
+				"Service Name": "S3 Standard",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "1.68",
+					"upfront": "0.00",
+					"12 months": "20.16"
+				},
+				"Properties": {
+					"S3 Standard storage": "50 GB per month",
+					"PUT, COPY, POST, LIST requests to S3 Standard": "50000",
+					"GET, SELECT, and all other requests from S3 Standard": "500000"
+				}
+			},
+			{
+				"Service Name": "Data Transfer",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {}
+			},
+			{
+				"Service Name": "AWS Fargate",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "43.22",
+					"upfront": "0.00",
+					"12 months": "518.64"
+				},
+				"Properties": {
+					"Operating system": "Linux",
+					"CPU Architecture": "x86",
+					"Average duration": "24 hours",
+					"Number of tasks or pods": "1 per day",
+					"Amount of ephemeral storage allocated for Amazon ECS": "20 GB",
+					"Amount of memory allocated": "2 GB"
+				}
+			},
+			{
+				"Service Name": "Amazon CloudWatch",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "57.16",
+					"upfront": "0.00",
+					"12 months": "685.93"
+				},
+				"Properties": {
+					"Number of mobile OTEL events and spans or spans per visit": "0",
+					"Mobile sampling rate": "0",
+					"Number of Metrics (includes detailed and custom metrics)": "50",
+					"GetMetricData: Number of metrics requested": "500000",
+					"GetMetricWidgetImage: Number of metrics requested": "0",
+					"Number of other API requests": "500000",
+					"Standard Logs: Data Ingested": "50 GB",
+					"Number of Dashboards": "3",
+					"Number of Standard Resolution Alarm Metrics": "20"
+				}
+			},
+			{
+				"Service Name": "AWS Data Transfer",
+				"Description": "Outbound Internet",
+				"Region": "Europe (Paris)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "45.00",
+					"upfront": "0.00",
+					"12 months": "540.00"
+				},
+				"Properties": {
+					"DT Inbound: Not selected": "0 TB per month",
+					"DT Outbound: Internet": "500 GB per month",
+					"DT Outbound: Not selected": "0 TB per month",
+					"DT Intra-Region:": "0 TB per month",
+					"Data transfer cost": "45"
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,21 @@
+﻿Résumé de l'estimation
+Coût initial,Coût mensuel,Total 12 months cost,Devise
+0,14423.330000000002,173079.96,USD
+,,* Inclut le coût initial
+
+
+Estimation détaillée
+Hiérarchie du groupe,Région,Description,Service,Frais initiaux,Frais mensuels,First 12 months total,Devise,Statut,Récapitulatif de configuration
+My Estimate,Europe (Paris),Stripe fraud scoring - Primary DB,Amazon Aurora PostgreSQL-Compatible DB,0,3353.46,40241.52,USD,,"Option de configuration de cluster Aurora PostgreSQL (Aurora Standard), Quantité (3), Type d’instance (db.r6g.2xlarge), Utilisation (100 %Utilized/Month), Modèle de tarification (OnDemand), Quantité de stockage (400 Go), Stockage de sauvegarde supplémentaire (400 Go)"
+My Estimate,Europe (Paris),Stripe fraud scoring - Inference layer,AWS Lambda,0,8329.59,99955.08,USD,,"Architecture (x86), Architecture (x86), Mode d’appel (Mise en tampon), Volume de magasin éphémère alloué (512 Mo), Nombre de requêtes (13000000000 par mois), Nombre de demandes de simultanéité provisionnée (1 par mois), Simultanéité (50), Heure à laquelle la simultanéité provisionnée est activée (730 heures)"
+My Estimate,Europe (Paris),Stripe fraud scoring - Feature store online,DynamoDB on-demand capacity,0,1129.51,13554.12,USD,,"Classe de table (Standard), Taille moyenne d'élément (tous les attributs) (1 Ko), Taille du stockage des données (50 Go)"
+My Estimate,Europe (Paris),Stripe fraud scoring - Feature store online,DynamoDB Streams,0,118.5,1422.00,USD,,Nombre de demandes d'API GetRecord de flux DynamoDB (500 million par mois)
+My Estimate,Europe (Paris),Stripe fraud scoring - Feature store online,DynamoDB Backup and restore,0,11.89,142.68,USD,,"Stockage de données de restauration à un instant dans le passé (PITR, Point-In-Time Recovery) (50 Go)"
+My Estimate,Europe (Paris),Stripe - Compliance datamart + reporting CFO,Amazon Redshift,0,1193.67,14324.04,USD,,"RPU de base (32), Durée d'exécution quotidienne attendue (en heures) (3), Stockage de sauvegarde supplémentaire (100 Go), Taille de stockage gérée (100 Go)"
+My Estimate,Europe (Paris),Stripe - Fraud ML training + inference fallback,SageMaker Training,0,71.3,855.60,USD,,"Stockage (SSD à usage général (gp2)), Nom de l'instance (ml.g4dn.xlarge), Heure(s) par instance et par tâche (16), Nombre d'instances par tâche (1), Nombre de tâches d'entraînement par mois (4)"
+My Estimate,Europe (Paris),Stripe - Fraud ML training + inference fallback,SageMaker Real-Time Inference,0,215.41000000000003,2584.92,USD,,"Stockage (SSD à usage général (gp2)), Nom de l'instance (ml.m5.xlarge), Nom de l'instance (ml.m5.xlarge), Nombre de modèles déployés (1), Nombre de modèles par point de terminaison (1), Nombre d'instances par point de terminaison (1), Nombre d'heures d'utilisation par jour du point de terminaison (24), Nombre de jours d'utilisation par mois du point de terminaison (30), Nombre de tâches Model Monitor par mois (30), Nombre d'instances Model Monitor par tâche (1), Heure(s) par instance Model Monitor par tâche (1), Données traitées ENTRANTES (500 Go), Données traitées SORTANTES (50 Go)"
+
+
+
+Accusé de réception
+"* AWS Pricing Calculator fournit seulement une estimation de vos frais AWS et n'inclut pas toutes les taxes qui peuvent s'appliquer. Les frais réels dépendent de divers facteurs, et notamment de votre utilisation réelle des services AWS."

@@ -1,0 +1,96 @@
+# ============================================================
+# Fichiers volumineux (> 100 Mo interdits par GitHub) & Médias
+# ============================================================
+fraudTest.csv
+fraudTrain.csv
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+*.tar.gz
+*.7z
+
+# ============================================================
+# Supports personnels de préparation à l'oral (non versionnés)
+# ============================================================
+*PITCH*ORAL*
+*pitch*oral*
+*Preparation_Orale*
+*Explication_Glossaire*
+*Boomer*
+*coaching*
+*transcript*
+coaching_segments.json
+_archives/
+
+# ============================================================
+# Bases de données locales, MLflow & Airflow (aucune donnée sensible sur Git)
+# ============================================================
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+mlruns/
+.mlflow/
+mlartifacts/
+**/airflow/logs/
+**/03_batch_airflow/logs/
+
+# ============================================================
+# Environnements virtuels & caches Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ============================================================
+# Data Lake Medallion (Bronze / Silver / Gold / Rejected / Lineage)
+# ============================================================
+**/data_lake/bronze/*
+!**/data_lake/bronze/.gitkeep
+**/data_lake/silver/*
+!**/data_lake/silver/.gitkeep
+**/data_lake/gold/*
+!**/data_lake/gold/.gitkeep
+**/data_lake/rejected/*
+!**/data_lake/rejected/.gitkeep
+**/data_lake/lineage/*
+!**/data_lake/lineage/.gitkeep
+
+# ============================================================
+# Secrets, clés et variables d'environnement
+# ============================================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.p12
+secrets/
+credentials/
+
+# ============================================================
+# Terraform (états locaux et plans)
+# ============================================================
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+tfplan*
+
+# ============================================================
+# Fichiers système & verrous Office
+# ============================================================
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,21 @@
+CERTIFICATION ARCHITECTE IA (RNCP 41993 — BLOC 4 : INDUSTRIALISATION, DÉPLOIEMENT & MLOPS)
+Candidat : Arnaud Hoarau
+Projet : CliNER-MLOps (Clinical NER RAG BioBERT + Qwen2.5-7B QLoRA + Drift Wasserstein + Auto-Kill EC2)
+
+- Lien GitHub complet du code source applicatif (API, Streamlit, MLOps, Terraform IaC, CI/CD) :
+  https://github.com/Whiitewizzard/cliner-mlops
+
+- Lien GitHub des workflows CI/CD GitHub Actions :
+  https://github.com/Whiitewizzard/cliner-mlops/actions
+
+- Lien GitHub du support de présentation (dépôt RNCP 41993) :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/04_BLOC_4_MLOPS_CLINER
+
+- Application Web Streamlit en production (Render) :
+  https://cliner-mlops.onrender.com/
+
+- Serveur MLflow & Model Registry (Google Cloud Run) :
+  https://mlflow-cliner-mlops-1054740171053.europe-west9.run.app
+
+- Vidéo de démonstration en production (incluse dans le ZIP Bloc 4) :
+  clinermlops_demo_video.mp4

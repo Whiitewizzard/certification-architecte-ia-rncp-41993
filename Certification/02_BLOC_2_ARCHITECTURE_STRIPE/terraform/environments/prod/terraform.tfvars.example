@@ -1,0 +1,22 @@
+# ============================================================
+# Example tfvars — copy to terraform.tfvars and edit as needed
+# ============================================================
+# `terraform.tfvars` is gitignored (never commit real values).
+# This .example file is committed as reference.
+
+project     = "stripe-ai"
+environment = "prod"
+owner       = "platform-team"
+aws_region  = "eu-west-3"
+
+# Networking
+vpc_cidr           = "10.42.0.0/16"
+availability_zones = ["eu-west-3a", "eu-west-3b", "eu-west-3c"]
+
+# Aurora
+aurora_instance_class = "db.r6g.2xlarge"
+aurora_replica_count  = 2
+
+# Lambda (fraud scoring)
+lambda_memory_mb               = 512
+lambda_provisioned_concurrency = 50

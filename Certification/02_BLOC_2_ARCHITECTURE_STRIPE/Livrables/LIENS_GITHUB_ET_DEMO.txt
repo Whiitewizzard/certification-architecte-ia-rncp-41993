@@ -1,0 +1,14 @@
+CERTIFICATION ARCHITECTE IA (RNCP 41993 — BLOC 2 : ARCHITECTURE DATA & CLOUD)
+Candidat : Arnaud HOARAU
+Cas d'étude : Stripe
+
+- Lien GitHub du dossier Bloc 2 (livrables & synthèse) :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993/tree/main/02_BLOC_2_ARCHITECTURE_STRIPE
+
+- Lien GitHub du dépôt global RNCP 41993 :
+  https://github.com/Whiitewizzard/certification-architecte-ia-rncp-41993
+
+- Lien GitHub du dépôt Terraform (Infrastructure as Code Stripe) :
+  https://github.com/Whiitewizzard/stripe-architecture-terraform
+
+Note : Ce bloc porte sur la conception d'architecture data et cloud souveraine (modélisation OLTP/OLAP/NoSQL, pipelines streaming, conformité PCI-DSS v4.0 / RGPD / CCPA, SLA d'inférence < 100 ms). Il ne comporte pas de déploiement applicatif en production ni de démonstration vidéo — les livrables sont des documents d'architecture (diagrammes, schémas de données, plans de conformité) et du code Infrastructure as Code (Terraform).
